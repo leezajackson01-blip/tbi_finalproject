@@ -11,7 +11,7 @@ by sex plotted over the years 2001 to 2010.
 - `tbi_rates.Rmd` – the final report 
 - `data/raw_data.csv` – raw data that shows TBI rates by sex and year
 - `code/` – R scripts that create the table and figure
-- `output/` – resulting table (`table1.png`) and figure (`figure1.png`)
+- `output/` – resulting table (`table1.rds`) and figure (`figure1.png`)
 - `Makefile` – detailed instructions on how to build
 
 ## table and figure code locations
@@ -21,3 +21,17 @@ by sex plotted over the years 2001 to 2010.
 
 # generating final report
 run "make install", run "make clean" then "make tbi_rates.html" in the terminal
+from the project folder
+
+# building the Docker image
+run "docker build -t leezajackson01/tbi_finalproject ." in the terminal from the 
+project folder, with Docker running
+
+The image is on DockerHub: https://hub.docker.com/r/leezajackson01/tbi_finalproject
+
+# generating final report with Docker
+Mac/Linux: run "make docker-report" in the terminal
+
+Windows (Git Bash): run "make docker-report-for-windows" in the terminal
+
+The finished report will be in `report/tbi_rates.html`.

@@ -7,4 +7,4 @@ data <- read.csv(absolute_path_to_data, header = TRUE)
 table1 <- sum_table <- gt(data) |>
   tab_header(title = "Rate of TBI (per 100,000) by sex, 2001-2010")
 
-gtsave(sum_table, here::here("output", "table1.png"))
+saveRDS(sum_table, here::here("output", "table1.rds"))

@@ -17,10 +17,10 @@ This data set shows the rates of traumatic brain injury related visits to the ED
 
 
 # Table
-The table below shows the rates of TBI, per 100,000 people, by sex from 2001 to 2010. The table shows that as the years go on, the TBI rates for both males and females increased. Further, males have higher TBI rates than males each year. 
+The table below shows the rates of TBI, per 100,000 people, by sex from 2001 to 2010. The table shows that as the years go on, the TBI rates for both males and females increased. Further, males have higher TBI rates than females each year. 
 
 ```{r formatted-table, echo = FALSE}
-knitr::include_graphics(here::here("output", "table1.png"))
+readRDS(here::here("output", "table1.rds"))
 ```
 
 # Figure
